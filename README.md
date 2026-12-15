@@ -14,7 +14,14 @@ Try this read-only request.
 
 > Use the domain migration skill to plan the move from `old.example` to `new.example`. Identify the live host and DNS provider, list the access you need, and show how you would verify the redirect and roll back the change.
 
-To carry out a move, specify the production project, the domains and subdomains in scope, and the changes the agent is authorized to apply. Sign in to the relevant provider tools on the machine running the agent. The skill includes setup guidance for Netlify, Vercel, Cloudflare, GitHub Pages, Route 53, and self-managed hosting. It also explains which Google Search Console step requires the dashboard.
+To carry out a move, specify the production project, the domains and subdomains in scope, and the changes the agent is authorized to apply. Sign in to the relevant provider tools on the machine running the agent.
+
+## Provider guides
+
+- [Registrars and shared hosting](references/registrars-and-shared-hosting.md) includes Hostinger, GoDaddy, Bluehost, Namecheap, Porkbun, SiteGround, IONOS, and hosting panels.
+- [Deployment platforms](references/managed-platforms.md) includes Netlify, Vercel, GitHub Pages, Cloudflare Pages, AWS, Firebase, Azure, Render, Railway, Heroku, and more.
+- [Website and commerce builders](references/site-builders.md) includes WordPress, Shopify, Wix, Squarespace, and Webflow.
+- [DNS, tunnels, and search](references/dns-and-edge.md) includes Cloudflare, Route 53, Google Cloud DNS, Azure DNS, and Search Console.
 
 ## What to expect
 
